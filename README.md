@@ -41,6 +41,7 @@ A single HTML file. Charts on the case-study pages use synthetic data. This repo
 - 16/16 daily and 2/2 weekly reports delivered in the first 16 days of unattended operation (from July 21, 2026)
 - 1 late-data day recovered automatically by retry
 - Reporting moved from weekly and manual to daily and automatic; adding a delivery channel became a configuration change
+- The funnel showed one stage losing a large share of customers; leadership saw it could be improved and decided to pursue a follow-up project
 
 ### Also at Obigo
 - Audited AI-generated tags on Pickle, Obigo's in-car podcast platform: analyzed tag frequency and distribution across 5 categories to find over-used, rarely used, and skewed tags, and delivered the findings as an HTML report built in R
@@ -78,6 +79,7 @@ A single HTML file. Charts on the case-study pages use synthetic data. This repo
 
 ### Output
 - Designed and implemented backend validation logic to ensure the integrity of mass spectrometry data
+- Checks for schema, missing values, and duplicates prevented blank or partial graphs and abnormal averages
 - Enabled a stable preprocessing pipeline and improved reproducibility of AI-based omics research
 
 ### Skills Used
@@ -96,7 +98,7 @@ A single HTML file. Charts on the case-study pages use synthetic data. This repo
 
 ### Context
 - Analysis of over 15 years of healthcare data
-- Comparative analysis across 33 EU countries
+- Comparative analysis across 33 European countries
 
 ### Problem
 - Heterogeneous healthcare data structures across countries and regions
@@ -107,13 +109,13 @@ A single HTML file. Charts on the case-study pages use synthetic data. This repo
 - Epidemiological analysis using age standardization and age-standardized death rates (ASDR)
 - Disease classification based on ICD-10 codes
 - Geospatial and interactive analytics using sf, leaflet, and giscoR
-- Dashboard development using Plotly and Crosstalk
+- Dashboard development using Shiny, Plotly, and Crosstalk
 
 ### Reproducible Research
 - Quarto-based analytical reports
 
 ### Output
-- Time-series and map visualizations of hospitalization and mortality rates for selected EU countries
+- Time-series and map visualizations of hospitalization and mortality rates for selected European countries
 - Supported researchers’ data accessibility and decision-making
 
 ### Skills Used
@@ -129,7 +131,18 @@ A single HTML file. Charts on the case-study pages use synthetic data. This repo
 
 ---
 
-## 4. Other Data Operations Experience
+## 4. Premier League Match Forecasts
+**Live Forecasting System**
+*Personal project · 2026* · [Live dashboard](https://soccer-prediction-1tcb.onrender.com) · [Code](https://github.com/alexjw312/soccer_prediction)
+
+- Forecasts home win, draw, and away win probabilities before kickoff, using Python, PostgreSQL, FastAPI, and GitHub Actions
+- Selected logistic regression over XGBoost with a rule fixed in advance, using 2,280 matches across six seasons
+- On a held-out season tested once: 46.3% accuracy against a 42.6% baseline, and 1.054 log loss against 1.086
+- Runs XGBoost in shadow mode for comparison, without changing the published forecasts
+
+---
+
+## 5. Other Data Operations Experience
 
 ### Applied Data & Operational Experience
 **ACT Foundation (Seoul)**
@@ -144,7 +157,7 @@ A single HTML file. Charts on the case-study pages use synthetic data. This repo
 *Mandatory military service · July 2021 – April 2023*
 
 - Managed detailed operational data on fighter-jet flights and missions
-- Coordinated with 30+ team members to complete missions under time pressure
+- Led a team of 30+ to complete missions under time pressure
 
 ### Key Takeaways
 - Developed an understanding of practical, real-world data management and operations
