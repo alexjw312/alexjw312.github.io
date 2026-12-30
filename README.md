@@ -11,7 +11,7 @@ A single HTML file. Charts on the case-study pages use synthetic data. This repo
 *Data & AI Intern · June – August 2026*
 
 ### Context
-- An at-home car-maintenance service from Obigo's group launched inside a major Korean insurer's app in May 2026
+- An at-home car-maintenance service from Obigo's group launched inside Samsung Fire & Marine's app in May 2026
 - The insurer received a weekly operations report covering traffic, reservations, and issues
 
 ### Problem
